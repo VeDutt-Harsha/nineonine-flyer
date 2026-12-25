@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nine O Nine: 6 nights to go</title>
+<meta name="description" content="New Year's Eve at Nine O Nine, 31.12. VDJ Rohit and Live Punjabi Dhol.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@800&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#120303;color:#F6E6D2;height:100dvh;display:flex;flex-direction:column;align-items:center}
+video{flex:1;min-height:0;width:100%;object-fit:contain;background:#120303}
+nav{width:100%;max-width:480px;display:flex;gap:10px;padding:10px 14px calc(12px + env(safe-area-inset-bottom))}
+a{flex:1;padding:14px 8px;text-align:center;text-decoration:none;font:800 20px/1.1 "Big Shoulders",Impact,sans-serif;text-transform:uppercase;border:2px solid #F6E6D2;color:#F6E6D2}
+a.book{background:#F6E6D2;color:#120303}
+a:focus-visible{outline:3px solid #EE5C26;outline-offset:2px}
+</style>
+</head>
+<body>
+<video src="reel-6.mp4" poster="poster-6.jpg" autoplay muted loop playsinline aria-label="6 nights to go: New Year's Eve at Nine O Nine"></video>
+<nav>
+<a class="book" href="tel:+919133909909">Book a table</a>
+<a href="https://www.instagram.com/nineonine.hyd/">See it with sound</a>
+</nav>
+<script>
+// iPhones in low power mode refuse to start video on their own: the first tap starts it
+const v=document.querySelector('video');addEventListener('click',()=>v.play().catch(()=>{}));
+</script>
+</body>
+</html>
